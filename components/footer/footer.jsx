@@ -73,7 +73,7 @@ export default function Footer() {
           <p>
             Made by:{" "}
             <a
-              href="https://fmwebagency.it"
+              href="https://fmerighi.it/"
               target="_blank"
               rel="nofollow noopener noreferrer"
             >
